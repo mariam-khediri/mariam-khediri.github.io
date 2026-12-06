@@ -360,8 +360,28 @@
           <i class="ri-instagram-fill"></i>
         </a>
       </div>
-      
       <div class="hero-buttons">
+        <div style="position: relative; display: inline-block;">
+          <button type="button" class="btn" onclick="const m = document.getElementById('cvDropdown'); m.style.display = m.style.display === 'block' ? 'none' : 'block';" style="cursor: pointer; border: none; font-family: inherit; font-size: inherit;">
+            <i class="ri-download-line"></i> Download CV <i class="ri-arrow-down-s-line"></i>
+          </button>
+          <div id="cvDropdown" style="display: none; position: absolute; top: 115%; left: 0; min-width: 100%; background: #141c2b; border: 1px solid var(--main-color); border-radius: 15px; overflow: hidden; z-index: 50; box-shadow: 0 10px 25px rgba(0,0,0,0.4);">
+            <a href="../Papier/cv_mariem-Khedhiri_Eng.pdf" download style="display: block; padding: 0.85rem 1.2rem; color: #fff; text-decoration: none; font-size: 0.95rem;">
+              <i class="ri-file-pdf-line"></i> English (PDF)
+            </a>
+            <a href="../Papier/cv_mariem-Khedhiri_Fr.pdf" download style="display: block; padding: 0.85rem 1.2rem; color: #fff; text-decoration: none; font-size: 0.95rem; border-top: 1px solid rgba(255,255,255,0.1);">
+              <i class="ri-file-pdf-line"></i> Français (PDF)
+            </a>
+          </div>
+        </div>
+
+        <a href="mailto:mariamkhediri1@gmail.com?subject=Contact%20from%20Portfolio" class="btn">
+          <i class="ri-mail-send-line"></i> Contact Me
+        </a>
+      </div>
+    </div>
+      
+<!--      <div class="hero-buttons">
         <a href="../Papier/Meriem-khedhiri.pdf" download class="btn">
           <i class="ri-download-line"></i> Download CV
         </a>
@@ -369,7 +389,7 @@
           <i class="ri-mail-send-line"></i> Contact Me
         </a>
       </div>
-    </div>
+    </div> -->
     
     <div class="hero-image">
       <img src="../img/professional-portrait.png" alt="Mariem Khedhiri - Software Engineer" class="profile-portrait">
